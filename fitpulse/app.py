@@ -902,6 +902,15 @@ def index():
     return send_from_directory(app.static_folder, "index.html")
 
 
+@app.after_request
+def _headers(resp):
+    if request.path in ("/sw.js", "/manifest.webmanifest", "/", "/index.html"):
+        resp.headers["Cache-Control"] = "no-cache"
+    if request.path == "/sw.js":
+        resp.headers["Service-Worker-Allowed"] = "/"
+    return resp
+
+
 @app.errorhandler(404)
 def not_found(e):
     if request.path.startswith("/api/"):

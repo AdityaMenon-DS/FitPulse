@@ -16,6 +16,7 @@ Log your lifts, track what you eat across four cuisines, record your sleep, and 
 - Progress tracking: volume, personal records, estimated 1RM, weekly streak
 
 **Nutrition**
+- Goal calculator (Settings): choose cut, maintain or bulk, enter sex, age, height, weight and training level, and get daily calories, protein, carbs and fats (Mifflin-St Jeor BMR x activity; cut -20%, bulk +10%; protein 1.8-2.2 g/kg). Or type your own targets. Progress bars on Nutrition and Dashboard
 - Meal diary (breakfast, lunch, dinner, snacks)
 - 143 foods across Indian, American, European/Western and Arabic/Middle Eastern cuisines, plus custom foods
 - Calories against your personal daily target, macros where available
